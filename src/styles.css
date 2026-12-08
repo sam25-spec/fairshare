@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f6f4ef; color: #222; }
+a { color: #0b6b4f; }
+button { cursor: pointer; font: inherit; }
+input, select, textarea { font: inherit; padding: .55rem .65rem; border: 1px solid #c9c4b8; border-radius: .5rem; background: #fff; width: 100%; }
+label { display: block; font-weight: 600; margin: .6rem 0 .25rem; }
+.app { max-width: 860px; margin: 0 auto; padding: 1rem 1rem 3rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+header h1 { margin: .2rem 0; font-size: 1.9rem; }
+.muted { color: #666; }
+.card { background: #fff; border: 1px solid #e2ded2; border-radius: .9rem; padding: 1rem; margin: 1rem 0; }
+.tabs { display: flex; gap: .4rem; flex-wrap: wrap; margin: 1rem 0; }
+.tabs button { border: 1px solid #c9c4b8; background: #fff; border-radius: 999px; padding: .45rem .9rem; }
+.tabs button.active { background: #0b6b4f; color: #fff; border-color: #0b6b4f; }
+.btn { background: #0b6b4f; color: #fff; border: none; border-radius: .55rem; padding: .6rem 1rem; }
+.btn.ghost { background: #fff; color: #222; border: 1px solid #c9c4b8; }
+.btn.small { padding: .35rem .6rem; font-size: .9rem; }
+.row { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 640px) { .grid2 { grid-template-columns: 1fr; } }
+.pill { display: inline-block; background: #e8f3ee; color: #0b6b4f; border-radius: 999px; padding: .15rem .6rem; font-size: .85rem; }
+.pill.warn { background: #fdeeda; color: #8a5200; }
+.pill.owe { background: #fbe4e4; color: #8a1d1d; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; padding: .45rem .3rem; border-bottom: 1px solid #eee; }
+ul.clean { list-style: none; padding: 0; margin: 0; }
+ul.clean li { padding: .5rem 0; border-bottom: 1px solid #f0ede6; }
+.notice { background: #fff8e6; border: 1px solid #f0d48a; border-radius: .6rem; padding: .7rem .9rem; margin: 1rem 0; }
+.error { background: #fbe4e4; border: 1px solid #e8a0a0; border-radius: .6rem; padding: .7rem .9rem; margin: 1rem 0; }
+.strip { display: flex; gap: 1rem; flex-wrap: wrap; }
+.strip div { background: #eef6f1; border-radius: .6rem; padding: .6rem .9rem; }
+.check { display: flex; gap: .5rem; align-items: flex-start; padding: .4rem 0; }
+.check input { width: auto; margin-top: .2rem; }
